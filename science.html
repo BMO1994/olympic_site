@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Science | Olfactra</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="index.html"><span class="hex"></span>OLFACTRA</a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a class="active" href="science.html">Our Science</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="blog.html">News</a></li>
+    <li><a href="careers.html">Careers</a></li>
+    <li><a href="careers.html#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" style="padding:90px 0 80px">
+  <div class="lattice"></div><div class="glow"></div>
+  <div class="wrap" style="position:relative">
+    <div class="eyebrow">Our Science</div>
+    <h1>Biological selectivity.<br><span>Electronic readout.</span></h1>
+    <p class="lead">The HYLA™ platform couples truncated canine olfactory receptors to graphene field-effect transistors through an engineered G-protein transducer, combining the specificity of biology with the sensitivity of 2D materials.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap grid g2">
+    <div>
+      <div class="eyebrow">01 · The receptor</div>
+      <h2>Canine olfactory GPCRs</h2>
+      <p>The domestic dog expresses roughly 800 functional olfactory receptor genes, around twice as many as humans, with well-characterised sensitivity to carboxylic acids, thiols and nitrogenous volatiles. These receptors are class A G-protein-coupled receptors (GPCRs): seven transmembrane helices linking an extracellular ligand-binding pocket to an intracellular G-protein interface.</p>
+      <p>Native GPCRs are hard to work with outside a cell. They need a lipid environment, aggregate easily and lose function on solid surfaces. This is the main reason receptor-based biosensors have struggled to reach commercial stability.</p>
+    </div>
+    <div>
+      <div class="eyebrow">02 · Truncation</div>
+      <h2>A 6-residue transmembrane anchor</h2>
+      <p>Olfactra's core innovation is the replacement of the seven-helix transmembrane bundle with a minimal six-amino-acid anchor, held in a functional conformation by a bespoke <strong>membrane scaffold protein (HMSP-3)</strong>.</p>
+      <p>HMSP-3 is a designed amphipathic α-helical belt that reconstitutes the lateral pressure profile of a lipid bilayer around the truncated anchor. This preserves the relative geometry of the extracellular ligand-binding loops (ECL2/ECL3) and the intracellular coupling loops (ICL2/ICL3), retaining full agonist-induced conformational change in a construct roughly 40% smaller than the native receptor.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">03 · Transduction</div>
+    <h2>Gα-trode: an engineered electro-G protein</h2>
+    <div class="grid g2">
+      <div>
+        <p>On ligand binding, the receptor's intracellular face opens to engage a G protein. In HYLA™ that partner is <strong>Gα-trode</strong>, a modified Gα<sub>olf</sub> subunit fused through a rigid linker to a pyrene-terminated graphene-binding domain.</p>
+        <p>Receptor engagement triggers GDP release and a ~1.8 nm displacement of the α-helical domain of Gα-trode. Because Gα-trode is non-covalently π-stacked onto the graphene channel, this motion changes the local charge distribution within the Debye length, giving a measurable shift in the Dirac point of the transistor.</p>
+        <p>The result is a label-free, reagent-free electrical readout of single binding events, with no amplification chemistry, fluorophores or optics.</p>
+      </div>
+      <div class="diagram">
+        <svg viewBox="0 0 460 300" width="100%" role="img" aria-label="Schematic of receptor, scaffold and Gα-trode on graphene">
+          <defs><filter id="g"><feGaussianBlur stdDeviation="3"/></filter></defs>
+          <rect x="20" y="250" width="420" height="16" rx="3" fill="#3fb6ff" opacity=".25"/>
+          <text x="230" y="290" fill="#8597ad" font-size="12" text-anchor="middle" font-family="monospace">Graphene channel (GFET)</text>
+          <rect x="20" y="266" width="60" height="10" fill="#8597ad"/><text x="50" y="245" fill="#8597ad" font-size="10" text-anchor="middle" font-family="monospace">Source</text>
+          <rect x="380" y="266" width="60" height="10" fill="#8597ad"/><text x="410" y="245" fill="#8597ad" font-size="10" text-anchor="middle" font-family="monospace">Drain</text>
+          <ellipse cx="170" cy="80" rx="55" ry="38" fill="#1f3a55" stroke="#3fb6ff"/>
+          <text x="170" y="84" fill="#d8e3f0" font-size="11" text-anchor="middle">Receptor ECD</text>
+          <rect x="120" y="125" width="100" height="22" rx="11" fill="none" stroke="#7fd4ff" stroke-dasharray="4 3"/>
+          <rect x="163" y="118" width="14" height="36" fill="#7fd4ff"/>
+          <text x="250" y="140" fill="#8597ad" font-size="10" font-family="monospace">HMSP-3 + 6-aa anchor</text>
+          <ellipse cx="170" cy="190" rx="45" ry="28" fill="#1f3a55" stroke="#3fb6ff"/>
+          <text x="170" y="194" fill="#d8e3f0" font-size="11" text-anchor="middle">Receptor ICD</text>
+          <ellipse cx="290" cy="215" rx="55" ry="26" fill="#0e3550" stroke="#3fb6ff" filter="url(#g)" opacity=".6"/>
+          <ellipse cx="290" cy="215" rx="55" ry="26" fill="#0e3550" stroke="#3fb6ff"/>
+          <text x="290" y="219" fill="#fff" font-size="12" text-anchor="middle">Gα-trode</text>
+          <line x1="290" y1="241" x2="290" y2="250" stroke="#3fb6ff" stroke-width="3"/>
+          <circle cx="135" cy="38" r="7" fill="#ffd166"/><text x="112" y="24" fill="#ffd166" font-size="10" font-family="monospace">ligand</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">04 · Device</div>
+    <h2>Why truncation enables miniaturisation</h2>
+    <p style="max-width:780px">Full-length GPCRs in nanodiscs occupy a footprint of ~80–100 nm² and carry substantial net charge that causes electrostatic repulsion between neighbouring sensing units. The truncated construct reduces footprint to ~35 nm² and lowers surface charge density, allowing receptor packing densities roughly 2.6× higher than nanodisc-based approaches. Higher density means more signal per unit area, which is how HYLA™ reaches clinically relevant sensitivity on a 1.2 mm² die.</p>
+    <table style="margin-top:30px">
+      <tr><th>Parameter</th><th>HYLA™ Gen 2</th><th>Typical nanodisc GPCR-GFET</th></tr>
+      <tr><td>Die area</td><td class="mono">1.2 mm²</td><td class="mono">9–25 mm²</td></tr>
+      <tr><td>Receptor footprint</td><td class="mono">~35 nm²</td><td class="mono">80–100 nm²</td></tr>
+      <tr><td>LoD (hexanal)</td><td class="mono">40 ppt</td><td class="mono">1–10 ppb</td></tr>
+      <tr><td>Response time (t<sub>90</sub>)</td><td class="mono">&lt;800 ms</td><td class="mono">5–30 s</td></tr>
+      <tr><td>Operational stability (37 °C)</td><td class="mono">&gt;90 days</td><td class="mono">7–14 days</td></tr>
+      <tr><td>Receptors per array</td><td class="mono">64 channels</td><td class="mono">1–8 channels</td></tr>
+    </table>
+  </div>
+</section>
+
+
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="index.html"><span class="hex"></span>OLFACTRA</a><p>Receptor-graphene olfactory sensing.<br>Cambridge · Boston</p></div>
+    <div><h4>Company</h4><ul><li><a href="science.html">Our Science</a></li><li><a href="team.html">Team</a></li><li><a href="blog.html">News</a></li><li><a href="careers.html">Careers</a></li></ul></div>
+    <div><h4>Investors</h4><ul><li><a href="careers.html#contact">Investor relations</a></li><li><a href="careers.html#contact">Press kit</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+  </div>
+  <p class="fine">© 2026 Olfactra Ltd. HYLA™ is a trademark of Olfactra. Olfactra is a fictional company created as a holiday party prank. No real partners, investors or people are depicted.</p>
+</div></footer>
+</body>
+</html>

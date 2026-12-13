@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Our Team | Olfactra</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .member {
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .avatar {
+      font-size: 4rem;
+      line-height: 1;
+      width: 96px;
+      height: 96px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(63, 182, 255, .18), transparent 70%);
+      border: 1px solid var(--line);
+      box-shadow: var(--glow)
+    }
+
+    .member .role {
+      font-family: "JetBrains Mono", monospace;
+      font-size: .78rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--blue)
+    }
+
+    .member p {
+      margin: 0;
+      color: var(--muted)
+    }
+
+    .avatar {
+      overflow: hidden
+    }
+
+    .avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .team-grid {
+      grid-template-columns: repeat(2, 1fr)
+    }
+
+    @media(max-width:760px) {
+      .team-grid {
+        grid-template-columns: 1fr
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="index.html"><span class="hex"></span>OLFACTRA</a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="science.html">Our Science</a></li>
+        <li><a class="active" href="team.html">Team</a></li>
+        <li><a href="blog.html">News</a></li>
+        <li><a href="careers.html">Careers</a></li>
+        <li><a href="careers.html#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding:80px 0 60px">
+    <div class="lattice"></div>
+    <div class="glow"></div>
+    <div class="wrap" style="position:relative">
+      <div class="eyebrow">Our Team</div>
+      <h1>The people who <span>made it their business</span> to know.</h1>
+      <p class="lead">Every one of us took a different path to Olfactra. None of them were sensible.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap grid team-grid">
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Nathaniel.jpg" alt="Dr. Nathaniel Pryce"></div>
+        <h3>Dr. Nathaniel Pryce</h3>
+        <div class="role">Founder, CEO &amp; Chief Sniffing Officer</div>
+        <p>In 25 years nobody has told Nathaniel he smells. He considers this suspicious.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Priya.jpg" alt="Dr. Priya Venkataraman"></div>
+        <h3>Dr. Priya Venkataraman</h3>
+        <div class="role">Chief Scientific Officer</div>
+        <p>PhD in Nanomaterials, ETH Zurich. BSc in Physics, University of Edinburgh. Priya previously led a research
+          group investigating graphene conductivity and nanoscale surface interactions. She oversees Olfactra's sensor
+          architecture and materials science programme.</p>
+        <p>At 16, Priya was struck by lightning while fetching a frisbee from a hedge. The scar healed into a hexagonal
+          lattice. Her chemistry teacher said "that looks like graphene," and that was that.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Sam.jpg" alt="Sam Okafor"></div>
+        <h3>Sam Okafor</h3>
+        <div class="role">Chief Operating Officer</div>
+        <p>A goose waited outside Sam's university halls every morning for three years. Sam built a colour-coded
+          spreadsheet to avoid it. The goose still won 40% of the time. Sam now runs our roadmap on the same
+          spreadsheet.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Marcus.jpg" alt="Dr. Marcus Bell"></div>
+        <h3>Marcus Bell</h3>
+        <div class="role">Business development manager</div>
+        <p>MA in Marketing, University of Leeds. BA in English Literature, University of Nottingham. Marcus previously
+          worked in brand strategy and communications for two international consumer technology companies. He is
+          responsible for Olfactra's brand identity, public relations and commercial positioning.</p>
+        <p>"I knew I was meant for a career in tech marketing when I visited the zoo when I was 8. A peacock escaped and
+          followed me for forty minutes. I named him Gerald. He was recaptured in the gift shop, standing very still
+          next to the peacock-feather pens."</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Ingrid.jpg" alt="Dr. Ingrid Solberg"></div>
+        <h3>Dr. Ingrid Solberg</h3>
+        <div class="role">Principal Scientist - Receptors</div>
+        <p>PhD in Molecular Biology, University of Oxford. MSc in Biotechnology, University College London. Ingrid
+          specialises in ligand binding and receptor signalling. She leads the functional validation and quality
+          assurance of Olfactra's engineered biological receptors.
+        <p>Ingrid first became interested in GPCRs after a particularly unpleasant experience with a neighbour's cat.
+          The cat repeatedly reacted to her presence before she entered the room. Convinced that the animal was
+          detecting something she couldn't, Ingrid spent several years studying biological chemoreception. She still
+          refuses to visit that neighbour.</p>
+
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Thomas.jpg" alt="Dr. Thomas Wróbel"></div>
+        <h3>Dr. Thomas Wróbel</h3>
+        <div class="role">Principal Scientist - Protein Engineering</div>
+        <p>PhD in Molecular Biology, University of Oxford. MSc in Biotechnology, University of Manchester. Tomasz
+          specialises in GPCR engineering, heterologous expression systems and synthetic biology. He leads the
+          development of Olfactra's engineered biological receptors.</p>
+        <p>His mother cut his fringe shorter before every school photo until, by Year 6, there was none left. He learned
+          you can remove more than anyone expects. Our 6-amino-acid anchor is, in many ways, his fringe.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Dana.jpg" alt="Dana Fairweather"></div>
+        <h3>Dana Fairweather</h3>
+        <div class="role">Head of Volunteer Studies &amp; Sock Logistics</div>
+        <p>Dana spent four summers in a leisure centre lost property office, "the happiest I have ever been." When she
+          saw a job advert mentioning "worn garment sample collection," she felt a deep calm.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Raj.jpg" alt="Raj Mistry"></div>
+        <h3>Raj Mistry</h3>
+        <div class="role">Senior Dirac Point Whisperer</div>
+        <p>Aged seven, Raj licked a 9-volt battery to find out what electricity tasted like. His answer, "Tuesday," has
+          never been explained.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Elena.jpg" alt="Dr. Elena Marchetti"></div>
+        <h3>Dr. Elena Marchetti</h3>
+        <div class="role">Head of Data Science &amp; Odour Sommelier</div>
+        <p>Elena has counted the ceiling tile holes in every room she has entered since 2009. Total: 4.1 million. She
+          insists it's unrelated to machine learning.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Gary.jpg" alt="Gary Thornton"></div>
+        <h3>Gary Thornton</h3>
+        <div class="role">Office Manager &amp; Deodorant Procurement Lead</div>
+        <p>Gary came to the building in 2023 for an interview with a different company. He got out of the lift on the
+          wrong floor and sat at an empty desk. Nobody has asked.</p>
+      </div>
+
+      <div class="card member">
+        <div class="avatar"><img src="images/Frog.jpg" alt="Hyla"></div>
+        <h3>Hyla</h3>
+        <div class="role">Office Frog &amp; Chief Moisture Officer</div>
+        <p>A European tree frog living by reception. Adopted after Nathaniel read that frogs breathe through their skin
+          and "don't have to worry about any of this."</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">Join us</div>
+      <h2>Have a strange origin story?</h2>
+      <p class="muted">We're hiring across biology, fabrication and electronics. <a href="careers.html">See open roles
+          →</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="cols">
+        <div><a class="logo" href="index.html"><span class="hex"></span>OLFACTRA</a>
+          <p>Receptor-graphene olfactory sensing.<br>Cambridge · Boston</p>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="science.html">Our Science</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="blog.html">News</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Investors</h4>
+          <ul>
+            <li><a href="careers.html#contact">Investor relations</a></li>
+            <li><a href="careers.html#contact">Press kit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="fine">© 2026 Olfactra Ltd. HYLA™ is a trademark of Olfactra. Olfactra is a
+        fictional company created as a holiday party prank. No real partners, investors or people are depicted.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
